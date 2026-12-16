@@ -89,4 +89,4 @@ cargo test
 
 * \[ \] Clean up and harden `powercurve_gen.py` telemetry recording
 * \[ \] Replace Chebyshev polynomial fitting with a cumulative trapezoidal integral to eliminate curve overshoot
-* \[ \] Upgrade the cost function to a time-weighted $\Delta(v^2) / \text{avg\_hp}$ model to weight taller gears by acceleration time
+* \[ \] Upgrade the cost function to a time-weighted model to weight taller gears by acceleration time
